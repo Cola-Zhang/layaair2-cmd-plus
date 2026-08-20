@@ -30,7 +30,7 @@ let exe = path.join(__dirname, "ProjectExportTools", "LayaAirCmdTool.max.js");
 
 console.log("path", path)
 console.log("exe",exe)
-args.push(path.resolve("laya", ".laya"));
+args.push(path.resolve(".laya"));
 args.push(`clear=${clear}`);
 args.push(`releasemode=${mode}`);
 args.push(`exportUICode=${code}`);
